@@ -1,0 +1,13 @@
+Part,Qty,Role,Robu_Product_Name,Robu_URL,Pack_Size,Listed_Price_INR,Listed_Price_USD
+ESP32-WROOM-32,1,Main controller,ESP WROOM 32 MCU Module Version: 1.1,https://robu.in/product/esp-wroom-32-esp32-wifi-bt-ble-mcu-module/,1 pc,415,4.4251
+A4988 stepper driver board,4,One per motor,A4988 driver Stepper Motor Driver - Good Quality (with Heatsink),https://robu.in/product/a4988-driver-stepper-motor-driver/,1 pc,159,1.6954
+Stepper motor,4,Moves the arm (NEMA 17 1.5A model),KS42STH34-1504A NEMA17 2.2kg-cm Stepper Motor - D-Type Shaft,https://robu.in/product/nema17-ks42sth34-1504a-stepper-motor-1-5a-34mm/,1 pc,797,8.4983
+AMS1117-3.3,1,3.3 V logic supply,AMS1117-3.3V 1A SOT-223 Voltage Regulator IC,https://robu.in/product/ams1117-3-3v-1a-sot-223-voltage-regulator-ic-pack-of-5-ics/,1 pc,10,0.1066
+100 uF capacitor,4,One on each driver's motor supply (35V rated),Rubycon 100uF 35V Leaded Aluminum Electrolytic Capacitor (35YXF100MEFCTA8X11.5),https://robu.in/product/35yxf100mefcta8x11-5-rubycon-100uf-35v-%25c2%25b120-280ma120hz-plugind8xl11-5mm-aluminum-electrolytic-capacitors-leaded-rohs/,1 pc,6,0.0640
+10 uF capacitor,2,Regulator input and output (50V rated),Rubycon 10uF 50V Leaded Aluminum Electrolytic Capacitor (50YXF10MEFCT15X11),https://robu.in/product/50yxf10mefct15x11-rubycon-10uf-50v-%25c2%25b120-plugind5xl11mm-aluminum-electrolytic-capacitors-leaded-rohs/,1 pc,8,0.0853
+10 k resistor,1,Used with the push button circuit,Yageo 10k Ohm 1/4W Through-Hole Axial Carbon Film Resistor (CFR-25JR-52-10K),https://robu.in/product/1-month-warranty-390/,1 pc,1.09,0.0116
+Push button,2,BOOT and a second button (likely reset),Tactile Push Button Switch 6x6x5 (Pack of 10),https://robu.in/product/6x6x5-tactile-push-button-switch/,Pack of 10,19,0.2026
+I2C OLED,1,Status display,GoldenMorning 0.96 Inch I2C/IIC 4-Pin OLED Display Module - WHITE,https://robu.in/product/0-96-inch-i2c-iic-oled-lcd-module-4pin-with-vcc-gnd-white/,1 pc,209,2.2285
+Barrel jack,1,Power input,DC-005 5.5x2.1mm Female DC Power Jack Supply Socket - 5Pcs,https://robu.in/product/dc-005-female-dc-power-jack-supply-socket-5-5x2-1mm/,Pack of 5,19,0.2026
+4-pin headers,6,"Motors (4), OLED (1), and J1 (1)",2.54mm 1x40 Pin Male Single Row Straight Short Header Strip (3 pcs.),https://robu.in/product/2-54mm-1x40-pin-male-single-row-straight-short-header-strip-pack-of-3/,Pack of 3 (120 pins total),9,0.0960
+TOTAL,27,,,,,,48.07
