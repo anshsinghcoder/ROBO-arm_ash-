@@ -9,7 +9,7 @@ A desktop robot arm that moves a soldering tip using four stepper motors, contro
 - that is where i thought why not make this ! cost less than engineer and does significantly more ! 
 
 ## 3D model
-[View in 3D](cad files/base.stl).
+[View in 3D](cad%20files/base.stl)
 
 
 ### There is a complete  BOM as csv in the files section , however i can't give any price to the arms and body themselves . u can 3d print them , cnc them USE THE CAD FILES TO FIND OUT HOW MUCH IT COSTS IN YOUR LOCALITY LOVEEE YA ! 
