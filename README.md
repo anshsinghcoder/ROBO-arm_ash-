@@ -12,9 +12,9 @@ A desktop robot arm that moves a soldering tip using four stepper motors, contro
 [View in 3D](cad files/base.stl).
 
 
-## There is a complete  BOM as csv in the files section , however i can't give any price to the arms and body themselves . u can 3d print them , cnc them USE THE CAD FILES TO FIND OUT HOW MUCH IT COSTS IN YOUR LOCALITY LOVEEE YA ! 
+### There is a complete  BOM as csv in the files section , however i can't give any price to the arms and body themselves . u can 3d print them , cnc them USE THE CAD FILES TO FIND OUT HOW MUCH IT COSTS IN YOUR LOCALITY LOVEEE YA ! 
 
-## HERE ARE ALL THE PARTS TO MAKE THIS LEGEND (SUGGEST SOME COOL NAMES FOR IT , I LIKED POPEYE NGL)
+### HERE ARE ALL THE PARTS TO MAKE THIS LEGEND (SUGGEST SOME COOL NAMES FOR IT , I LIKED POPEYE NGL)
 - **ESP32-WROOM-32 (`U2`):** The brain—runs 4-axis motion, kinematics, and UI comms.
 - **4× NEMA 17 + 4× A4988 (`A1`–`A4`):** Moves base, shoulder, elbow, and wrist. Keep the heatsinks stuck on.
 - **Power (`J2`, `J1`, `U1`):** `24 V` in at `J2` → off-board buck on `J1` → `AMS1117-3.3` for `3.3 V` logic.
