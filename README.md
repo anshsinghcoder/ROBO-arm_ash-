@@ -1,6 +1,9 @@
 # ROBO-arm_ash
 ### A robotic soldering arm that does not cost you a liver and a kidney.
 
+![Base exploded view](image/render.PNG)
+
+
 ## Overview 
 A desktop robot arm that moves a soldering tip using four stepper motors, controlled by an ESP32. The aim is affordable automated soldering for makers and small workshops. it also looks kinda cool ngl.. 
 
@@ -16,10 +19,15 @@ A desktop robot arm that moves a soldering tip using four stepper motors, contro
 
 ### HERE ARE ALL THE PARTS TO MAKE THIS LEGEND (SUGGEST SOME COOL NAMES FOR IT , I LIKED POPEYE NGL)
 - **ESP32-WROOM-32 (`U2`):** The brain—runs 4-axis motion, kinematics, and UI comms.
+  
 - **4× NEMA 17 + 4× A4988 (`A1`–`A4`):** Moves base, shoulder, elbow, and wrist. Keep the heatsinks stuck on.
+
 - **Power (`J2`, `J1`, `U1`):** `24 V` in at `J2` → off-board buck on `J1` → `AMS1117-3.3` for `3.3 V` logic.
+
 - **Caps & headers:** `100 µF` (`C3`, `C5`–`C7`) eats motor spikes, `10 µF` (`C2`, `C4`) smooths `U1`, and 4-pin headers (`J3`–`J5`, `J7`) keep motor cables pluggable.
+
 - **Controls:** `BOOT` (`SW1`), `RESET` (`SW2` + `R1` `10 kΩ`), and a `0.96"` I²C OLED (`J6`).
+
 - **Body (`cad files/`):** Rotating base, bicep ("arnold"), forearm, motor clamp, and soldering iron clamp.
 
 ## Quick assembly gyide and cautions so that u dont become KFC ! 
